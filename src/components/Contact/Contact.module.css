@@ -1,0 +1,46 @@
+.contactWrapper {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 10px;
+  max-width: 100%;
+  border-color: rgb(230, 222, 222);
+  border-radius: 10px;
+  border-style: solid;
+  border-width: 1px;
+}
+
+.infoWrapper {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.contactName {
+  font-style: italic;
+}
+
+.deleteContactBtn {
+  display: flex;
+  align-items: center;
+  border: none;
+  height: 36px;
+  box-sizing: border-box;
+  align-self: center;
+  padding: 10px;
+  color: rgb(53, 52, 52);
+  background-color: rgb(238, 238, 238);
+
+  transition: background-color ease-in-out 250ms;
+}
+
+.deleteContactBtn:hover,
+.deleteContactBtn:focus {
+  background-color: rgb(183, 183, 183);
+}
